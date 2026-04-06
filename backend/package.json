@@ -1,0 +1,19 @@
+{
+  "name": "etr-backend",
+  "version": "1.0.0",
+  "description": "Emerging Tech Register API server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "migrate": "node migrations/run.js",
+    "seed": "node seeds/seed.js",
+    "ingest": "node scripts/ingest.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  }
+}

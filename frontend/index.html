@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emerging Tech Register</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Emerging Tech Register</h1>
+            <p class="subtitle">Insurance Risk Intelligence for Emerging Technologies</p>
+        </div>
+        <nav>
+            <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+            <button class="nav-btn" data-page="registry">Tech Registry</button>
+            <button class="nav-btn" data-page="risks">Risk Overview</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Dashboard Page -->
+        <section id="page-dashboard" class="page active">
+            <div class="page-header">
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="summary-cards" id="summary-cards">
+                <div class="card card-total">
+                    <h3>Total Technologies</h3>
+                    <p id="stat-total">0</p>
+                </div>
+                <div class="card card-action">
+                    <h3>Action Required</h3>
+                    <p id="stat-action">0</p>
+                </div>
+                <div class="card card-monitor">
+                    <h3>Monitoring</h3>
+                    <p id="stat-monitor">0</p>
+                </div>
+                <div class="card card-watch">
+                    <h3>Watching</h3>
+                    <p id="stat-watch">0</p>
+                </div>
+            </div>
+
+            <div class="charts-container">
+                <div class="chart-box">
+                    <h3>Technologies by Domain</h3>
+                    <canvas id="domain-chart"></canvas>
+                </div>
+                <div class="chart-box">
+                    <h3>Risk Score Distribution</h3>
+                    <canvas id="risk-chart"></canvas>
+                </div>
+            </div>
+
+            <div class="charts-container">
+                <div class="chart-box">
+                    <h3>Average Risk by Domain</h3>
+                    <canvas id="domain-risk-chart"></canvas>
+                </div>
+                <div class="chart-box">
+                    <h3>Maturity Breakdown</h3>
+                    <canvas id="maturity-chart"></canvas>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>Action Required Alerts</h3>
+                <div id="action-alerts" class="alert-list">
+                    <p class="empty-msg">No action items.</p>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>Recently Added</h3>
+                <div id="recent-additions" class="recent-list">
+                    <p class="empty-msg">No technologies cataloged yet.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registry Page -->
+        <section id="page-registry" class="page">
+            <div class="page-header">
+                <h2>Technology Registry</h2>
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Search technologies...">
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="filter-domain">Domain:</label>
+                    <select id="filter-domain">
+                        <option value="">All Domains</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filter-maturity">Maturity:</label>
+                    <select id="filter-maturity">
+                        <option value="">All Levels</option>
+                        <option value="Research">Research</option>
+                        <option value="Prototype">Prototype</option>
+                        <option value="Early Adoption">Early Adoption</option>
+                        <option value="Mainstream">Mainstream</option>
+                        <option value="Declining">Declining</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filter-sort">Sort:</label>
+                    <select id="filter-sort">
+                        <option value="last_updated">Recently Updated</option>
+                        <option value="name">Name</option>
+                        <option value="domain">Domain</option>
+                        <option value="maturity">Maturity</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="tech-grid" class="tech-grid">
+                <p class="empty-msg">Loading technologies...</p>
+            </div>
+
+            <div id="pagination" class="pagination"></div>
+        </section>
+
+        <!-- Technology Detail (dynamically loaded) -->
+        <section id="page-detail" class="page">
+            <div id="tech-detail">
+                <p class="empty-msg">Select a technology to view details.</p>
+            </div>
+        </section>
+
+        <!-- Risk Overview Page -->
+        <section id="page-risks" class="page">
+            <div class="page-header">
+                <h2>Risk Overview</h2>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="risk-filter-urgency">Urgency:</label>
+                    <select id="risk-filter-urgency">
+                        <option value="">All</option>
+                        <option value="Action Required">Action Required</option>
+                        <option value="Monitor">Monitor</option>
+                        <option value="Watch">Watch</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="risk-filter-score">Min Risk Score:</label>
+                    <select id="risk-filter-score">
+                        <option value="">Any</option>
+                        <option value="5">5 - Critical</option>
+                        <option value="4">4 - High</option>
+                        <option value="3">3 - Moderate</option>
+                        <option value="2">2 - Low</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="risk-filter-category">Category:</label>
+                    <select id="risk-filter-category">
+                        <option value="">All Categories</option>
+                        <option value="Cyber Risk">Cyber Risk</option>
+                        <option value="Liability Risk">Liability Risk</option>
+                        <option value="Professional Risk">Professional Risk</option>
+                        <option value="Property Risk">Property Risk</option>
+                        <option value="Regulatory Risk">Regulatory Risk</option>
+                        <option value="Reputational Risk">Reputational Risk</option>
+                        <option value="Systemic Risk">Systemic Risk</option>
+                    </select>
+                </div>
+            </div>
+
+            <table id="risk-table" class="data-table">
+                <thead>
+                    <tr>
+                        <th>Technology</th>
+                        <th>Domain</th>
+                        <th>Risk Score</th>
+                        <th>Category</th>
+                        <th>Urgency</th>
+                        <th>Affected Lines</th>
+                    </tr>
+                </thead>
+                <tbody id="risk-body">
+                </tbody>
+            </table>
+            <p id="no-risks" class="empty-msg" style="display:none;">No risk assessments found.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Emerging Tech Register v1.0 — Insurance Risk Intelligence</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/components/charts.js"></script>
+    <script src="js/components/filters.js"></script>
+    <script src="js/components/table.js"></script>
+    <script src="js/pages/dashboard.js"></script>
+    <script src="js/pages/registry.js"></script>
+    <script src="js/pages/detail.js"></script>
+    <script src="js/pages/risks.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

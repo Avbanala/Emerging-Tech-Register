@@ -1,0 +1,182 @@
+[
+  {
+    "id": "tech-001",
+    "name": "Large Language Models (LLMs)",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "Large Language Models",
+    "description": "Large language models are AI systems trained on vast text datasets that can generate, analyze, and transform human language. Built on transformer architecture, models like GPT-4, Claude, Gemini, and Llama power applications from chatbots to code generation. These models demonstrate emergent capabilities including reasoning, summarization, and creative writing. Enterprise adoption is accelerating across legal, healthcare, finance, and insurance sectors, fundamentally changing how knowledge work is performed.",
+    "maturity": "Early Adoption",
+    "key_players": ["OpenAI", "Anthropic", "Google DeepMind", "Meta AI", "Mistral AI"],
+    "insurance_relevance": "LLMs create significant exposure across multiple insurance lines. Professional liability risks emerge when LLM outputs are relied upon for decisions in healthcare, legal, or financial advice. Cyber liability increases as LLMs can be exploited for social engineering attacks. Errors & omissions exposure grows for companies deploying LLM-powered products that produce inaccurate or harmful outputs. Regulatory risk is rising with the EU AI Act and similar frameworks targeting general-purpose AI.",
+    "adoption_signals": ["Over 80% of Fortune 500 companies using LLMs by 2025", "Enterprise API revenue exceeding $10B annually", "Integration into major productivity suites (Microsoft 365, Google Workspace)"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://arxiv.org/abs/2303.08774", "title": "GPT-4 Technical Report", "credibility": 5},
+      {"url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai", "title": "McKinsey State of AI Report", "credibility": 4}
+    ],
+    "tags": ["llm", "generative-ai", "natural-language-processing", "chatbot", "enterprise-ai", "transformer"]
+  },
+  {
+    "id": "tech-002",
+    "name": "AI Agents & Orchestration",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "AI Agents & Orchestration",
+    "description": "AI agents are autonomous systems that can plan, reason, and execute multi-step tasks using tools and APIs. Unlike simple chatbots, agents can browse the web, write and execute code, manage files, and interact with external services. Multi-agent systems coordinate several specialized agents to tackle complex workflows. Frameworks like LangChain, CrewAI, and Claude Code enable rapid agent development. The insurance industry is beginning to explore agents for claims processing, underwriting assistance, and risk assessment automation.",
+    "maturity": "Prototype",
+    "key_players": ["Anthropic", "OpenAI", "LangChain", "Microsoft (AutoGen)", "Google (Vertex AI Agents)"],
+    "insurance_relevance": "AI agents introduce novel liability questions: who is responsible when an autonomous agent makes a harmful decision? Technology E&O exposure increases as agent failures can cascade across integrated systems. Professional liability risks emerge when agents are used for regulated activities like underwriting or claims decisions. The autonomy of these systems challenges existing policy language around 'human error' and 'negligence'.",
+    "adoption_signals": ["Rapid growth in agent framework GitHub stars (LangChain: 80K+)", "Major cloud providers launching agent platforms", "Early enterprise pilots in financial services and insurance"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://arxiv.org/abs/2308.08155", "title": "A Survey on Large Language Model based Autonomous Agents", "credibility": 5},
+      {"url": "https://www.gartner.com/en/articles/intelligent-agent-ai", "title": "Gartner on AI Agents", "credibility": 4}
+    ],
+    "tags": ["ai-agents", "autonomous-systems", "multi-agent", "orchestration", "automation", "agentic-ai"]
+  },
+  {
+    "id": "tech-003",
+    "name": "Generative AI for Images & Video",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "Generative AI",
+    "description": "Generative AI systems that create photorealistic images, videos, and audio from text prompts or other inputs. Technologies like Stable Diffusion, DALL-E, Midjourney, and Sora can produce content indistinguishable from human-created media. These tools are being adopted across marketing, entertainment, design, and education. Deepfake capabilities raise significant concerns about misinformation, fraud, and identity theft.",
+    "maturity": "Early Adoption",
+    "key_players": ["OpenAI (DALL-E, Sora)", "Stability AI", "Midjourney", "Adobe (Firefly)", "Runway ML"],
+    "insurance_relevance": "Deepfake-enabled fraud creates direct claims exposure for cyber and crime policies. Media liability risks surge as AI-generated content raises copyright and defamation concerns. Professional liability exposure increases for agencies and studios using AI-generated content commercially. Identity theft and social engineering attacks powered by synthetic media threaten personal lines. Intellectual property disputes over AI training data create E&O exposure for technology companies.",
+    "adoption_signals": ["AI-generated content becoming standard in advertising workflows", "Deepfake detection becoming a new cybersecurity category", "Multiple lawsuits filed over AI training data and copyright"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://openai.com/research/video-generation-models-as-world-simulators", "title": "OpenAI Sora Technical Report", "credibility": 5},
+      {"url": "https://www.europol.europa.eu/publications-events/publications/facing-reality-law-enforcement-and-challenge-of-deepfakes", "title": "Europol Deepfake Report", "credibility": 5}
+    ],
+    "tags": ["generative-ai", "deepfakes", "image-generation", "video-synthesis", "synthetic-media", "diffusion-models"]
+  },
+  {
+    "id": "tech-004",
+    "name": "Autonomous Vehicles",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "Autonomous Systems",
+    "description": "Self-driving vehicles that use AI, computer vision, LiDAR, and sensor fusion to navigate without human intervention. Ranging from Level 2 (driver assistance) to Level 5 (full autonomy), these systems are being deployed in ride-hailing, trucking, and personal vehicles. Waymo and Cruise operate commercial robotaxi services in select US cities. Tesla's Full Self-Driving system is widely deployed as an advanced driver assistance system. The technology is fundamentally reshaping automotive insurance and liability frameworks.",
+    "maturity": "Early Adoption",
+    "key_players": ["Waymo (Alphabet)", "Tesla", "Cruise (GM)", "Mobileye (Intel)", "Aurora Innovation"],
+    "insurance_relevance": "Autonomous vehicles are the most direct disruptor to the insurance industry. The shift from driver liability to manufacturer/software liability transforms auto insurance fundamentals. Product liability exposure for OEMs and software providers increases dramatically. Questions of algorithmic decision-making in crash scenarios create novel liability frameworks. Cyber liability emerges from vehicle hacking and remote exploitation risks. Workers' compensation implications arise from trucking and delivery automation.",
+    "adoption_signals": ["Waymo completing 100,000+ paid rides per week", "Tesla FSD deployed on millions of vehicles", "Regulatory frameworks emerging in multiple US states and EU"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.nhtsa.gov/technology-innovation/automated-vehicles-safety", "title": "NHTSA Automated Vehicles Safety", "credibility": 5},
+      {"url": "https://www.swissre.com/institute/research/topics-and-risk-dialogues/digital-business-model-and-cyber-risk/autonomous-vehicles.html", "title": "Swiss Re Autonomous Vehicles Report", "credibility": 5}
+    ],
+    "tags": ["autonomous-vehicles", "self-driving", "lidar", "computer-vision", "auto-insurance", "robotaxi"]
+  },
+  {
+    "id": "tech-005",
+    "name": "Computer Vision & Medical Imaging AI",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "Computer Vision",
+    "description": "AI systems that analyze visual data for object detection, classification, and segmentation. In healthcare, these systems can detect cancers, analyze radiology scans, and assist in surgical procedures with superhuman accuracy in narrow tasks. Beyond healthcare, computer vision powers quality control in manufacturing, surveillance systems, retail analytics, and agricultural monitoring. The technology relies on convolutional neural networks and increasingly on vision transformers.",
+    "maturity": "Early Adoption",
+    "key_players": ["Google Health", "NVIDIA (Clara)", "Viz.ai", "Aidoc", "PathAI"],
+    "insurance_relevance": "Medical imaging AI creates complex professional liability scenarios: if an AI misses a diagnosis, is liability on the radiologist, the hospital, or the software vendor? Product liability increases for AI-assisted medical devices. Errors in manufacturing quality control powered by CV could lead to product defect claims. Privacy and surveillance applications create cyber and media liability exposure. The technology's 'black box' nature complicates claims adjudication.",
+    "adoption_signals": ["FDA has approved 800+ AI-enabled medical devices", "Computer vision market projected at $40B+ by 2027", "Standard component in modern manufacturing quality systems"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices", "title": "FDA AI/ML Medical Devices List", "credibility": 5},
+      {"url": "https://www.nature.com/articles/s41591-023-02448-8", "title": "Nature Medicine AI Diagnostics Review", "credibility": 5}
+    ],
+    "tags": ["computer-vision", "medical-imaging", "diagnostics", "healthcare-ai", "object-detection", "quality-control"]
+  },
+  {
+    "id": "tech-006",
+    "name": "MLOps & AI Infrastructure",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "MLOps & AI Infrastructure",
+    "description": "The platforms, tools, and practices for deploying, monitoring, and managing machine learning models in production. MLOps encompasses model training infrastructure (GPU clusters, TPUs), experiment tracking, model registries, feature stores, monitoring for model drift, and automated retraining pipelines. As enterprises scale AI deployments, MLOps failures can cascade into production system outages affecting millions of users.",
+    "maturity": "Early Adoption",
+    "key_players": ["NVIDIA", "Databricks", "Weights & Biases", "MLflow (Linux Foundation)", "Hugging Face"],
+    "insurance_relevance": "Infrastructure failures in AI systems can cause widespread service outages, triggering business interruption claims. Model drift — where AI systems degrade over time — creates insidious professional liability exposure. Technology E&O risks increase as MLOps vendors' platforms underpin critical business decisions. GPU supply chain concentration creates systemic risk if major infrastructure providers experience outages. The cost of AI compute creates significant financial exposure for training failures.",
+    "adoption_signals": ["MLOps platforms standard in enterprise AI stacks", "GPU cloud spend exceeding $100B annually", "Model monitoring becoming a compliance requirement"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://mlops.community/", "title": "MLOps Community Resources", "credibility": 3},
+      {"url": "https://www.gartner.com/reviews/market/mlops-platforms", "title": "Gartner MLOps Platforms Review", "credibility": 4}
+    ],
+    "tags": ["mlops", "ai-infrastructure", "model-deployment", "gpu", "model-monitoring", "feature-store"]
+  },
+  {
+    "id": "tech-007",
+    "name": "Reinforcement Learning & Robotics Control",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "Reinforcement Learning",
+    "description": "Reinforcement learning (RL) trains AI agents through trial and error with reward signals. When applied to robotics, RL enables physical systems to learn complex manipulation tasks, locomotion, and navigation autonomously. Applications range from warehouse automation and surgical robots to industrial process optimization. Recent breakthroughs in sim-to-real transfer allow training in simulation environments before deploying to physical robots.",
+    "maturity": "Prototype",
+    "key_players": ["Google DeepMind", "Boston Dynamics", "Covariant", "Physical Intelligence", "Figure AI"],
+    "insurance_relevance": "RL-controlled robots operating in human environments create direct product liability and general liability exposure. The trial-and-error nature of learning means unexpected behaviors can cause injuries or property damage. Workers' compensation implications as robots work alongside humans in warehouses and factories. The difficulty of explaining RL-based decisions complicates liability determination. Industrial automation insurance needs to account for AI-driven operational changes.",
+    "adoption_signals": ["Humanoid robot prototypes from multiple companies", "Amazon deploying 750,000+ robots in warehouses", "RL becoming standard for complex control problems"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://arxiv.org/abs/2301.12597", "title": "Reinforcement Learning for Robotics Survey", "credibility": 5},
+      {"url": "https://www.bostondynamics.com/resources", "title": "Boston Dynamics Technical Resources", "credibility": 4}
+    ],
+    "tags": ["reinforcement-learning", "robotics", "automation", "sim-to-real", "humanoid-robots", "industrial-automation"]
+  },
+  {
+    "id": "tech-008",
+    "name": "Edge AI & On-Device Intelligence",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "MLOps & AI Infrastructure",
+    "description": "Running AI models directly on edge devices (smartphones, IoT sensors, vehicles, cameras) rather than in the cloud. Edge AI enables real-time inference with lower latency, reduced bandwidth costs, and improved privacy. Technologies like Apple Neural Engine, Qualcomm AI Engine, and Google Edge TPU power on-device AI. Applications include real-time translation, voice assistants, autonomous driving perception, and smart factory monitoring.",
+    "maturity": "Early Adoption",
+    "key_players": ["Apple", "Qualcomm", "Google (Edge TPU)", "Intel (Movidius)", "NVIDIA (Jetson)"],
+    "insurance_relevance": "Edge AI devices making autonomous decisions without cloud connectivity create unique liability scenarios — if a safety-critical decision is made by an edge device that has stale model data, who bears responsibility? Product liability increases for consumer devices with embedded AI. Privacy implications are complex: while edge processing reduces data transmission, it also distributes sensitive processing to potentially vulnerable endpoints. IoT device security and the expanding attack surface create cyber liability exposure.",
+    "adoption_signals": ["All major smartphone chipsets include AI accelerators", "Edge AI market projected at $70B+ by 2027", "Standard in automotive ADAS systems"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.qualcomm.com/products/technology/artificial-intelligence", "title": "Qualcomm AI Engine Documentation", "credibility": 4},
+      {"url": "https://www.idc.com/promo/edge-computing", "title": "IDC Edge Computing Forecast", "credibility": 4}
+    ],
+    "tags": ["edge-ai", "on-device", "iot", "tinyml", "real-time-inference", "embedded-ai"]
+  },
+  {
+    "id": "tech-009",
+    "name": "Natural Language Processing in Legal & Compliance",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "Natural Language Processing",
+    "description": "Specialized NLP systems designed for legal document analysis, contract review, regulatory compliance monitoring, and litigation prediction. These systems can analyze thousands of contracts in hours, identify regulatory changes relevant to specific businesses, and predict litigation outcomes. The insurance industry uses NLP for policy analysis, claims document processing, and regulatory filing automation.",
+    "maturity": "Early Adoption",
+    "key_players": ["Harvey AI", "Thomson Reuters (CoCounsel)", "Kira Systems (Litera)", "Luminance", "Relativity"],
+    "insurance_relevance": "Direct application to insurance operations: NLP for claims processing, policy analysis, and underwriting creates both opportunity and risk. Professional liability exposure increases when legal professionals rely on AI-generated contract analysis. E&O risks for compliance tools that miss regulatory changes. The technology could reduce claims costs but also create new exposure if AI misinterprets policy language. Regulatory bodies are scrutinizing AI-assisted legal decisions.",
+    "adoption_signals": ["Major law firms deploying AI assistants firm-wide", "Insurance carriers piloting NLP for claims triage", "Legal AI market exceeding $2B annually"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://legal.thomsonreuters.com/en/insights/ai-in-law", "title": "Thomson Reuters AI in Legal Practice", "credibility": 4},
+      {"url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/technology/artificial-intelligence/", "title": "ABA AI Resources", "credibility": 5}
+    ],
+    "tags": ["nlp", "legal-ai", "compliance", "contract-analysis", "regulatory-tech", "claims-processing"]
+  },
+  {
+    "id": "tech-010",
+    "name": "AI-Powered Cybersecurity",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "subdomain": "AI Agents & Orchestration",
+    "description": "The use of AI and machine learning for threat detection, incident response, vulnerability assessment, and security operations automation. AI cybersecurity systems can analyze network traffic patterns, detect anomalies, identify zero-day threats, and automate response actions. Conversely, threat actors are using AI to generate more sophisticated phishing attacks, develop malware, and find vulnerabilities. This creates an AI arms race in cybersecurity.",
+    "maturity": "Mainstream",
+    "key_players": ["CrowdStrike", "Palo Alto Networks", "Darktrace", "SentinelOne", "Microsoft Security"],
+    "insurance_relevance": "AI cybersecurity is directly relevant to cyber insurance underwriting and pricing. AI-enhanced threats increase claims frequency and severity. The effectiveness of AI security tools influences risk assessment for cyber policies. Cyber insurers need to evaluate whether policyholders are using adequate AI-powered defenses. The dual-use nature of AI in cybersecurity means both offensive and defensive capabilities are accelerating simultaneously, creating a moving target for risk assessment.",
+    "adoption_signals": ["AI security tools standard in enterprise SOCs", "Cyber insurance carriers requiring AI threat detection", "AI-generated phishing increasing attack success rates by 3-5x"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.crowdstrike.com/global-threat-report/", "title": "CrowdStrike Global Threat Report", "credibility": 4},
+      {"url": "https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges", "title": "ENISA AI Cybersecurity Report", "credibility": 5}
+    ],
+    "tags": ["cybersecurity", "threat-detection", "ai-security", "soc-automation", "phishing", "zero-day"]
+  }
+]

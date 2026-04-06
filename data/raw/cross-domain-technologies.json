@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tech-011",
+    "name": "Quantum Computing",
+    "domain": "Quantum Computing",
+    "subdomain": "Quantum Hardware",
+    "description": "Quantum computers use quantum mechanical phenomena — superposition, entanglement, and interference — to process information in fundamentally different ways than classical computers. While current quantum systems are noisy and limited in qubit count (NISQ era), they are advancing toward fault-tolerant quantum computing. The most immediate threat to insurance is quantum computing's ability to break current encryption standards (RSA, ECC), threatening data security across all industries.",
+    "maturity": "Prototype",
+    "key_players": ["IBM Quantum", "Google Quantum AI", "IonQ", "Rigetti Computing", "PsiQuantum"],
+    "insurance_relevance": "The 'harvest now, decrypt later' threat means sensitive data encrypted today could be decrypted when quantum computers mature, creating long-tail cyber liability exposure. Crypto-agility — the ability to transition to quantum-safe cryptography — becomes an underwriting factor. Financial services disruption from quantum advantages in optimization and simulation could affect D&O exposure. The enormous R&D investment required creates technology E&O risks for quantum computing providers.",
+    "adoption_signals": ["IBM roadmap targeting 100K+ qubits by 2033", "NIST finalizing post-quantum cryptography standards", "Government quantum initiatives exceeding $30B globally"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.nist.gov/pqcrypto", "title": "NIST Post-Quantum Cryptography", "credibility": 5},
+      {"url": "https://quantum.ibm.com/", "title": "IBM Quantum Computing Roadmap", "credibility": 4}
+    ],
+    "tags": ["quantum-computing", "post-quantum-cryptography", "qubits", "encryption", "nisq", "quantum-advantage"]
+  },
+  {
+    "id": "tech-012",
+    "name": "CRISPR & Gene Editing",
+    "domain": "Biotechnology",
+    "subdomain": "Gene Editing (CRISPR)",
+    "description": "CRISPR-Cas9 and next-generation gene editing tools allow precise modification of DNA in living organisms. Applications span human therapeutics (sickle cell disease, cancer immunotherapy), agriculture (drought-resistant crops), and synthetic biology. The first CRISPR-based therapies have received regulatory approval, opening a new era of genetic medicine. Gene drives could modify entire wild populations, raising profound ecological and ethical questions.",
+    "maturity": "Early Adoption",
+    "key_players": ["CRISPR Therapeutics", "Editas Medicine", "Intellia Therapeutics", "Beam Therapeutics", "Vertex Pharmaceuticals"],
+    "insurance_relevance": "Product liability exposure for gene therapy manufacturers is enormous — adverse effects may not manifest for years or decades, creating long-tail claims scenarios. Professional liability for clinicians administering gene therapies. Environmental liability from gene drives that could irreversibly alter ecosystems. Life insurance underwriting must account for genetic modifications. Clinical trial insurance for gene editing studies carries extreme severity potential.",
+    "adoption_signals": ["FDA approved first CRISPR therapy (Casgevy) in 2023", "Gene therapy market projected at $30B+ by 2030", "Agricultural gene editing exempted from GMO regulations in several countries"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products", "title": "FDA Approved Gene Therapy Products", "credibility": 5},
+      {"url": "https://www.nature.com/articles/d41586-023-03797-7", "title": "Nature CRISPR Therapeutics Review", "credibility": 5}
+    ],
+    "tags": ["crispr", "gene-editing", "gene-therapy", "biotechnology", "genomics", "precision-medicine"]
+  },
+  {
+    "id": "tech-013",
+    "name": "Industrial Internet of Things (IIoT)",
+    "domain": "Internet of Things (IoT)",
+    "subdomain": "Industrial IoT",
+    "description": "Networks of sensors, actuators, and computing devices embedded in industrial equipment, buildings, and infrastructure. IIoT enables predictive maintenance, real-time monitoring, digital twins, and automated control of industrial processes. Smart factories, connected power grids, and intelligent transportation systems are key applications. The convergence of IT and OT (operational technology) networks creates new cybersecurity challenges.",
+    "maturity": "Early Adoption",
+    "key_players": ["Siemens", "GE Digital", "Honeywell", "ABB", "Rockwell Automation"],
+    "insurance_relevance": "IIoT dramatically changes property insurance risk profiles through predictive maintenance (reducing equipment failure) but also introduces cyber-physical risks where a network breach could cause physical damage. Business interruption exposure shifts as IIoT systems become critical operational infrastructure. Product liability for IIoT device manufacturers increases when devices control safety-critical systems. Workers' compensation is affected by both improved workplace monitoring and new cyber-physical hazards.",
+    "adoption_signals": ["IIoT connections exceeding 15B devices globally", "Digital twin adoption in 50%+ of manufacturing enterprises", "OT security becoming a dedicated insurance product category"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.idc.com/getdoc.jsp?containerId=prUS51280623", "title": "IDC IoT Spending Forecast", "credibility": 4},
+      {"url": "https://www.cisa.gov/topics/industrial-control-systems", "title": "CISA ICS Security Resources", "credibility": 5}
+    ],
+    "tags": ["iiot", "industrial-iot", "smart-factory", "digital-twin", "scada", "ot-security", "predictive-maintenance"]
+  },
+  {
+    "id": "tech-014",
+    "name": "Decentralized Finance (DeFi)",
+    "domain": "Blockchain & Web3",
+    "subdomain": "DeFi & Smart Contracts",
+    "description": "Financial services built on blockchain networks that operate without traditional intermediaries. DeFi protocols enable lending, borrowing, trading, and insurance through smart contracts — self-executing code on blockchains like Ethereum. While DeFi promises financial inclusion and transparency, it has experienced billions in losses from smart contract exploits, flash loan attacks, and protocol failures. Decentralized insurance protocols are emerging as a new category.",
+    "maturity": "Early Adoption",
+    "key_players": ["Uniswap", "Aave", "MakerDAO", "Lido Finance", "Chainlink"],
+    "insurance_relevance": "DeFi directly challenges traditional insurance models by offering decentralized alternatives (Nexus Mutual, InsurAce). Smart contract risk creates a new insurable peril category. Professional liability for auditors of smart contracts. D&O exposure for token governance participants. The lack of regulatory clarity creates compliance risks for insurers considering DeFi exposure. Crypto custody and key management are emerging insurable risks.",
+    "adoption_signals": ["DeFi TVL (Total Value Locked) exceeding $100B", "Institutional DeFi participation growing", "Regulatory frameworks emerging (MiCA in EU)"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://defillama.com/", "title": "DeFi Llama TVL Tracker", "credibility": 3},
+      {"url": "https://www.bis.org/publ/work1066.htm", "title": "BIS DeFi Risk Assessment", "credibility": 5}
+    ],
+    "tags": ["defi", "blockchain", "smart-contracts", "ethereum", "crypto", "decentralized-insurance"]
+  },
+  {
+    "id": "tech-015",
+    "name": "Brain-Computer Interfaces (BCIs)",
+    "domain": "Biotechnology",
+    "subdomain": "Brain-Computer Interfaces",
+    "description": "Devices that create a direct communication pathway between the brain and external technology. Invasive BCIs (like Neuralink's implant) use electrode arrays inserted into brain tissue, while non-invasive BCIs use EEG or fNIRS. Current applications focus on restoring movement and communication for paralyzed patients. Future applications may include memory enhancement, direct brain-to-brain communication, and cognitive augmentation. The technology raises profound questions about neural privacy and cognitive liberty.",
+    "maturity": "Research",
+    "key_players": ["Neuralink", "Synchron", "BrainGate", "Kernel", "Blackrock Neurotech"],
+    "insurance_relevance": "BCIs create unprecedented product liability exposure — device failures in the brain could cause severe injury or death. Clinical trial insurance for invasive procedures carries extreme risk. Long-term liability for implanted devices that may need replacement or updating. Neural data privacy creates a new category of cyber liability. Workers' compensation and disability insurance may need to account for cognitive enhancement. Life insurance underwriting will need to address implanted neurotechnology.",
+    "adoption_signals": ["Neuralink receiving FDA breakthrough device designation", "Synchron's Stentrode in human trials", "DARPA investing $100M+ in BCI research"],
+    "first_cataloged": "2026-03-31",
+    "last_updated": "2026-03-31",
+    "sources": [
+      {"url": "https://www.nature.com/articles/s41586-023-06377-x", "title": "Nature BCI Clinical Trial Results", "credibility": 5},
+      {"url": "https://neuralink.com/blog/", "title": "Neuralink Technical Updates", "credibility": 3}
+    ],
+    "tags": ["bci", "brain-computer-interface", "neuralink", "neurotechnology", "neural-implant", "neuroprosthetics"]
+  }
+]

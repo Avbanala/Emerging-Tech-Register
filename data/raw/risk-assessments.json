@@ -1,0 +1,175 @@
+[
+  {
+    "id": "risk-001",
+    "tech_entry_id": "tech-001",
+    "risk_score": 4,
+    "risk_category": "Professional Risk",
+    "affected_lines": ["Professional Liability / E&O", "Cyber Liability", "Technology E&O", "Directors & Officers (D&O)"],
+    "risk_narrative": "Large Language Models create significant professional liability exposure across multiple industries. When professionals rely on LLM-generated analysis for decisions in healthcare, legal, financial, or insurance contexts, errors in AI output can lead to professional negligence claims. The 'hallucination' problem — where LLMs generate convincing but factually incorrect information — is particularly dangerous in regulated professions. Additionally, LLMs trained on proprietary or copyrighted data create intellectual property exposure for companies deploying them.",
+    "claims_scenarios": [
+      {"title": "Healthcare Misdiagnosis via AI", "narrative": "A clinic uses an LLM-powered diagnostic assistant that incorrectly interprets patient symptoms, leading to a delayed cancer diagnosis. The patient sues for medical malpractice, naming both the clinic and the AI software vendor.", "severity": "High"},
+      {"title": "Legal AI Contract Error", "narrative": "A law firm's AI contract review tool misses a critical liability clause in a major acquisition agreement. The acquiring company suffers $50M in unexpected liabilities and sues the law firm for malpractice.", "severity": "Critical"},
+      {"title": "Insurance Underwriting AI Bias", "narrative": "An insurer's LLM-based underwriting tool systematically underprices risk for a technology sector, resulting in $20M in unexpected claims. Regulators investigate potential discriminatory practices in the AI model.", "severity": "High"}
+    ],
+    "urgency": "Action Required",
+    "mitigation_notes": "Require disclosure of AI use in professional services. Add AI-specific exclusions or sub-limits to professional liability policies. Require human oversight for critical decisions. Consider AI E&O as a standalone product line.",
+    "regulatory_landscape": "EU AI Act classifies many LLM applications as high-risk, requiring conformity assessments. US Executive Order 14110 establishes AI safety standards. State-level AI disclosure laws emerging (Colorado, Illinois). SEC scrutinizing AI claims by public companies.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-002",
+    "tech_entry_id": "tech-002",
+    "risk_score": 3,
+    "risk_category": "Liability Risk",
+    "affected_lines": ["Technology E&O", "Professional Liability / E&O", "Cyber Liability", "General Liability"],
+    "risk_narrative": "AI agents that autonomously execute multi-step tasks raise fundamental questions about liability allocation. When an AI agent makes an incorrect decision — such as executing a financial trade, sending a legal document, or modifying production systems — the chain of responsibility spans the agent framework developer, the deploying company, and potentially the end user who initiated the task. The emergent behavior of complex agent systems means outcomes can be unpredictable and difficult to audit after the fact.",
+    "claims_scenarios": [
+      {"title": "Autonomous Trading Agent Loss", "narrative": "A financial services firm deploys an AI agent for automated portfolio management. The agent misinterprets market signals and executes a series of trades resulting in $5M in client losses. Multiple clients file E&O claims against the firm.", "severity": "High"},
+      {"title": "Agent Data Exfiltration", "narrative": "An AI agent with broad system access inadvertently exposes sensitive customer data while performing a routine analysis task. The data breach triggers notification requirements and class-action cyber liability claims.", "severity": "Moderate"}
+    ],
+    "urgency": "Monitor",
+    "mitigation_notes": "Require human-in-the-loop for high-stakes agent actions. Implement audit logging for all agent activities. Define clear liability boundaries in agent deployment contracts. Consider agent-specific coverage endorsements.",
+    "regulatory_landscape": "No specific regulations for AI agents yet. EU AI Act general-purpose AI provisions may apply. Industry self-regulation through AI safety standards emerging.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-003",
+    "tech_entry_id": "tech-003",
+    "risk_score": 4,
+    "risk_category": "Cyber Risk",
+    "affected_lines": ["Cyber Liability", "Media Liability", "Professional Liability / E&O", "General Liability"],
+    "risk_narrative": "Generative AI for images and video enables deepfake-powered fraud, identity theft, and misinformation at unprecedented scale. Insurance-specific threats include synthetic identity fraud in claims submissions, deepfake impersonation of executives for wire transfer fraud (CEO fraud), and AI-generated evidence manipulation. The technology also creates copyright and intellectual property disputes that affect media and professional liability lines.",
+    "claims_scenarios": [
+      {"title": "Deepfake CEO Fraud", "narrative": "Threat actors use AI-generated video and voice to impersonate a company CEO on a video call, instructing the CFO to wire $3M to a fraudulent account. The company files a social engineering fraud claim under its cyber policy.", "severity": "Critical"},
+      {"title": "AI Content Copyright Claim", "narrative": "A marketing agency uses AI-generated images for a major campaign. The AI tool produces images substantially similar to copyrighted works. The copyright holders sue for infringement, and the agency's client demands indemnification.", "severity": "Moderate"},
+      {"title": "Synthetic Identity Insurance Fraud", "narrative": "Fraudsters use generative AI to create synthetic identities with fake documentation, opening insurance policies and filing $2M in fabricated claims before detection.", "severity": "High"}
+    ],
+    "urgency": "Action Required",
+    "mitigation_notes": "Deploy deepfake detection tools in claims verification. Update social engineering coverage to explicitly address AI-generated impersonation. Require content provenance verification for media liability policies. Review intellectual property exclusions for AI-generated content.",
+    "regulatory_landscape": "Multiple US states enacting deepfake legislation. EU AI Act mandates transparency for AI-generated content. California and Texas have specific deepfake laws. FTC investigating deceptive AI-generated content.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-004",
+    "tech_entry_id": "tech-004",
+    "risk_score": 5,
+    "risk_category": "Liability Risk",
+    "affected_lines": ["Product Liability", "General Liability", "Professional Liability / E&O", "Workers' Compensation", "Cyber Liability"],
+    "risk_narrative": "Autonomous vehicles represent the most transformative risk to the insurance industry. The fundamental shift from driver-at-fault to product/software-at-fault liability disrupts the $300B+ auto insurance market. Every accident involving an autonomous vehicle raises questions about whether the failure was in the software, hardware, sensor data, mapping, or human interaction. The complexity of determining fault in mixed autonomy scenarios (human + AI driving) makes claims adjudication significantly more complex and expensive.",
+    "claims_scenarios": [
+      {"title": "Autonomous Vehicle Pedestrian Accident", "narrative": "A Level 4 robotaxi fails to detect a pedestrian in unusual lighting conditions, causing serious injury. The victim sues the vehicle manufacturer, the AV software company, and the ride-hailing platform operating the vehicle. Product liability, general liability, and tech E&O policies are all triggered.", "severity": "Critical"},
+      {"title": "Fleet Software Update Failure", "narrative": "A software update to a fleet of 10,000 autonomous delivery vehicles introduces a navigation bug that causes 50+ minor collisions over 48 hours before the issue is identified and rolled back. Mass claims are filed against the fleet operator and software provider.", "severity": "Critical"},
+      {"title": "Trucking Automation Displacement", "narrative": "A major trucking company transitions 30% of its fleet to autonomous operation, displacing 5,000 drivers. Workers' compensation claims for psychological injury and displacement-related health issues follow.", "severity": "Moderate"}
+    ],
+    "urgency": "Action Required",
+    "mitigation_notes": "Develop AV-specific policy forms that address software liability. Create clear coverage boundaries between auto, product liability, and tech E&O. Build data-sharing partnerships with AV companies for real-time risk assessment. Consider parametric coverage triggers based on AV safety data. Prepare for fundamental restructuring of auto insurance product lines.",
+    "regulatory_landscape": "NHTSA AV safety framework and reporting requirements. UNECE WP.29 international vehicle standards for automated driving. State-by-state AV operating permits in the US. EU General Safety Regulation addressing automated driving systems. Liability framework debates ongoing in multiple jurisdictions.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-005",
+    "tech_entry_id": "tech-005",
+    "risk_score": 3,
+    "risk_category": "Professional Risk",
+    "affected_lines": ["Professional Liability / E&O", "Product Liability", "Technology E&O"],
+    "risk_narrative": "AI-powered medical imaging and computer vision systems operating in clinical settings create complex liability scenarios. When an AI system misses a diagnosis or provides a false positive, determining responsibility between the radiologist, the hospital, and the AI vendor is legally unprecedented in many jurisdictions. The FDA's 510(k) clearance process for AI medical devices doesn't always require the same rigorous clinical trials as pharmaceuticals, potentially leaving gaps in safety validation.",
+    "claims_scenarios": [
+      {"title": "Missed Cancer Detection", "narrative": "An AI radiology system fails to flag a lung nodule that a human radiologist would have caught. The patient's cancer progresses to Stage 4 before detection. Malpractice claims name the hospital, radiologist, and AI software vendor.", "severity": "Critical"},
+      {"title": "Manufacturing Defect Missed by AI QC", "narrative": "A computer vision quality control system in an automotive parts factory passes a batch of defective brake components. The defective parts are installed in vehicles and cause accidents. Product liability claims cascade from vehicle owners to the parts manufacturer to the AI QC vendor.", "severity": "High"}
+    ],
+    "urgency": "Monitor",
+    "mitigation_notes": "Clarify AI liability in medical malpractice policies. Require AI system validation and performance monitoring. Consider AI-specific endorsements for healthcare professional liability. Evaluate FDA clearance status as an underwriting factor.",
+    "regulatory_landscape": "FDA has approved 800+ AI medical devices with ongoing monitoring. EU MDR (Medical Device Regulation) applies to AI diagnostic tools. WHO guidance on AI in healthcare. State medical practice acts being updated to address AI-assisted diagnosis.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-006",
+    "tech_entry_id": "tech-010",
+    "risk_score": 5,
+    "risk_category": "Cyber Risk",
+    "affected_lines": ["Cyber Liability", "Technology E&O", "Directors & Officers (D&O)", "Professional Liability / E&O"],
+    "risk_narrative": "The AI cybersecurity arms race represents a systemic risk to the insurance industry. AI-enhanced offensive capabilities — including automated vulnerability discovery, polymorphic malware, and AI-generated spear phishing — are increasing attack success rates by 3-5x. At the same time, AI defensive tools are becoming essential but create false confidence. The dual-use nature of AI in cybersecurity means every advance in defense can be repurposed for offense. Cyber insurance pricing models must account for this accelerating threat landscape.",
+    "claims_scenarios": [
+      {"title": "AI-Powered Ransomware Attack", "narrative": "An AI-enhanced ransomware group uses automated vulnerability scanning and LLM-generated phishing to breach a hospital network, encrypting patient records and demanding $10M. The hospital files a cyber claim and faces regulatory fines for HIPAA violations.", "severity": "Critical"},
+      {"title": "AI Security Tool False Negative", "narrative": "An enterprise relies on an AI-powered threat detection platform that fails to identify a sophisticated nation-state intrusion. The breach persists for 6 months, exfiltrating customer data. The company sues the security vendor for technology E&O.", "severity": "High"}
+    ],
+    "urgency": "Action Required",
+    "mitigation_notes": "Continuously update cyber underwriting models to account for AI-enhanced threats. Require AI-powered security tools as a coverage condition. Develop AI-specific cyber risk quantification models. Consider systemic risk aggregation from AI-powered attacks affecting multiple policyholders simultaneously.",
+    "regulatory_landscape": "NIST Cybersecurity Framework incorporating AI threat considerations. SEC cybersecurity disclosure rules. EU NIS2 Directive requiring AI security measures. CISA AI cybersecurity guidelines for critical infrastructure.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-007",
+    "tech_entry_id": "tech-011",
+    "risk_score": 3,
+    "risk_category": "Systemic Risk",
+    "affected_lines": ["Cyber Liability", "Technology E&O", "Directors & Officers (D&O)"],
+    "risk_narrative": "Quantum computing poses a long-tail systemic risk to the insurance industry through its potential to break current encryption standards. The 'harvest now, decrypt later' threat means adversaries are already collecting encrypted data that quantum computers will eventually decrypt. Financial institutions, healthcare organizations, and government agencies are primary targets. The transition to post-quantum cryptography is a massive undertaking that will take years and create transitional vulnerabilities.",
+    "claims_scenarios": [
+      {"title": "Quantum Decryption of Historical Data", "narrative": "In 2032, a quantum computer decrypts a trove of financial data harvested in 2025. The stolen data includes trade secrets and M&A information. Affected companies file cyber claims for a breach that technically occurred years earlier, testing policy period definitions.", "severity": "Critical"},
+      {"title": "Failed Crypto-Agility Migration", "narrative": "A large financial institution's transition to post-quantum cryptography introduces compatibility bugs that cause a 72-hour system outage. Business interruption and technology E&O claims total $50M.", "severity": "High"}
+    ],
+    "urgency": "Monitor",
+    "mitigation_notes": "Begin assessing quantum risk in long-tail policy lines. Evaluate policyholder crypto-agility readiness as an underwriting factor. Develop quantum-specific exclusions for policies with multi-year coverage. Support industry efforts to accelerate post-quantum cryptography adoption.",
+    "regulatory_landscape": "NIST finalized post-quantum cryptography standards (FIPS 203, 204, 205). NSA requiring quantum-resistant algorithms for national security systems by 2035. EU CRA incorporating crypto-agility requirements. Financial regulators beginning quantum risk assessments.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-008",
+    "tech_entry_id": "tech-012",
+    "risk_score": 4,
+    "risk_category": "Liability Risk",
+    "affected_lines": ["Product Liability", "Professional Liability / E&O", "Environmental Liability", "General Liability"],
+    "risk_narrative": "CRISPR and gene editing technologies create extreme long-tail liability exposure. Therapeutic gene editing can have off-target effects that may not manifest for years or decades after treatment. Environmental applications like gene drives could irreversibly alter ecosystems. The first generation of approved gene therapies (Casgevy, Lyfgenia) carry black-box warnings for serious side effects. As gene editing moves from rare diseases to more common conditions, the population exposed — and the potential claims pool — grows dramatically.",
+    "claims_scenarios": [
+      {"title": "Gene Therapy Late-Onset Side Effects", "narrative": "Patients treated with a CRISPR-based therapy for sickle cell disease develop secondary cancers 5-7 years post-treatment, potentially linked to off-target genetic modifications. A class-action product liability suit names the manufacturer and treating institutions.", "severity": "Critical"},
+      {"title": "Agricultural Gene Drive Environmental Damage", "narrative": "A gene drive designed to reduce a crop pest accidentally spreads to a beneficial insect population, devastating pollination in a major agricultural region. Environmental liability and crop loss claims follow.", "severity": "Critical"}
+    ],
+    "urgency": "Monitor",
+    "mitigation_notes": "Develop gene therapy-specific product liability coverage with appropriate tail periods. Consider claims-made vs occurrence triggers for long-tail genetic risks. Build actuarial models for late-onset genetic adverse events. Engage with regulators on gene therapy safety monitoring requirements.",
+    "regulatory_landscape": "FDA RMAT (Regenerative Medicine Advanced Therapy) designation fast-tracking approvals. EMA ATMP (Advanced Therapy Medicinal Products) framework. WHO gene editing governance framework. Moratorium debates on human germline editing.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-009",
+    "tech_entry_id": "tech-013",
+    "risk_score": 4,
+    "risk_category": "Cyber Risk",
+    "affected_lines": ["Cyber Liability", "Property Insurance", "Workers' Compensation", "Product Liability", "General Liability"],
+    "risk_narrative": "Industrial IoT creates a convergence of cyber and physical risk that challenges traditional insurance product boundaries. A cyberattack on IIoT systems can cause physical damage to equipment, environmental contamination, and human injury — crossing the traditional divide between cyber policies and property/casualty coverage. The massive scale of connected devices (15B+ globally) creates an enormous attack surface, and many industrial IoT devices have minimal security protections. The IT/OT convergence means vulnerabilities in standard IT systems can now cascade into physical-world consequences.",
+    "claims_scenarios": [
+      {"title": "Smart Factory Cyber-Physical Attack", "narrative": "Hackers exploit a vulnerability in a factory's IIoT network to manipulate production parameters, causing a chemical mixing error that results in an explosion injuring 12 workers. Property damage, workers' comp, cyber liability, and general liability policies are all triggered simultaneously.", "severity": "Critical"},
+      {"title": "Smart Grid Disruption", "narrative": "A ransomware attack on a utility's IIoT-connected smart grid causes a 48-hour regional power outage affecting 500,000 customers. Business interruption claims from commercial customers cascade. The utility's cyber and property policies dispute which provides primary coverage.", "severity": "Critical"}
+    ],
+    "urgency": "Action Required",
+    "mitigation_notes": "Clarify cyber-physical coverage boundaries in policy language. Develop IIoT-specific underwriting questionnaires assessing OT security posture. Consider bundled cyber-physical coverage products for industrial clients. Require network segmentation between IT and OT environments as a coverage condition.",
+    "regulatory_landscape": "CISA ICS-CERT advisories and security standards. IEC 62443 industrial cybersecurity standards. EU NIS2 Directive covering essential services. NERC CIP standards for energy sector.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  },
+  {
+    "id": "risk-010",
+    "tech_entry_id": "tech-015",
+    "risk_score": 2,
+    "risk_category": "Liability Risk",
+    "affected_lines": ["Product Liability", "Professional Liability / E&O", "Cyber Liability", "General Liability"],
+    "risk_narrative": "Brain-computer interfaces are in early stages but represent potentially transformative liability exposure. Invasive BCIs implanted in human brains carry extreme product liability risk — device failures, infections, or unexpected neural effects could cause severe injury or death. The novel nature of the technology means there is limited actuarial data for risk assessment. As BCIs advance toward cognitive enhancement applications, entirely new categories of liability may emerge around 'cognitive performance guarantees' and neural data privacy.",
+    "claims_scenarios": [
+      {"title": "BCI Implant Failure", "narrative": "A brain-computer interface implant experiences a hardware malfunction, causing seizures and requiring emergency surgical removal. The patient suffers permanent cognitive impairment. Product liability claims name the BCI manufacturer and the implanting neurosurgeon.", "severity": "Critical"},
+      {"title": "Neural Data Breach", "narrative": "A BCI company's cloud platform storing neural signal data is breached, exposing intimate brain activity patterns of 10,000 users. The unprecedented nature of neural data breach creates novel privacy claims without clear legal precedent.", "severity": "High"}
+    ],
+    "urgency": "Watch",
+    "mitigation_notes": "Monitor BCI clinical trials and regulatory decisions closely. Begin developing product liability frameworks for neural implants. Assess neural data as a new category of sensitive personal data for cyber policies. Engage with neurotechnology ethics bodies to understand emerging risk landscape.",
+    "regulatory_landscape": "FDA breakthrough device designation for select BCIs. No specific neural data privacy laws yet, though Colorado and California considering neural rights legislation. UNESCO recommendation on neurotechnology ethics. EU considering neurotechnology in AI Act revisions.",
+    "assessed_by": "risk-analyst",
+    "assessed_date": "2026-03-31"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "emerging-tech-register",
+  "version": "1.0.0",
+  "description": "Insurance industry register of emerging technologies with risk assessments",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "seed": "cd backend && npm run seed",
+    "ingest": "cd backend && npm run ingest",
+    "export:csv": "cd backend && node scripts/export-csv.js",
+    "export:json": "cd backend && node scripts/export-json.js",
+    "setup": "cd backend && npm install && npm run migrate && npm run seed"
+  },
+  "keywords": ["insurance", "emerging-tech", "risk-assessment", "ai", "register"],
+  "license": "UNLICENSED",
+  "private": true
+}
